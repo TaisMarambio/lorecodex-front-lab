@@ -1,0 +1,111 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-js-sidebar-accent: var(--sidebar-accent);
+  --color-js-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-js-sidebar-border: var(--sidebar-border);
+  --color-js-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  /* Base Token System - Shadcn/ui convention with custom palette */
+
+  /* Backgrounds - Navy Theme #0B1020 */
+  --background: hsl(226 48% 8.5%);
+  /* #0B1020 */
+  --foreground: hsl(210 40% 98%);
+  /* #f8fafc Slate 50 */
+
+  /* Cards & Surfaces - Lighter Navy */
+  --card: hsl(224 40% 13%);
+  /* #131B2E */
+  --card-foreground: hsl(210 40% 98%);
+
+  --popover: hsl(224 40% 13%);
+  --popover-foreground: hsl(210 40% 98%);
+
+  /* Brand - Orange #F57E00 */
+  --primary: hsl(31 100% 48%);
+  --primary-foreground: hsl(0 0% 100%);
+
+  /* Secondary - Slate 800 */
+  --secondary: hsl(215 28% 17%);
+  /* #1e293b */
+  --secondary-foreground: hsl(210 40% 98%);
+
+  /* Muted (Text & BG) */
+  --muted: hsl(215 28% 17%);
+  --muted-foreground: hsl(215 20% 65%);
+  /* #94a3b8 Slate 400 */
+
+  /* Accent (Hover states) - Low Opacity Orange or Slate */
+  --accent: hsl(215 28% 22%);
+  /* Slightly lighter than secondary */
+  --accent-foreground: hsl(210 40% 98%);
+
+  --destructive: hsl(0 62.8% 30.6%);
+  --destructive-foreground: hsl(0 0% 98%);
+
+  /* Borders & Inputs - Slate 700/800 */
+  --border: hsl(215 25% 22%);
+  /* #2b3544 - Between Slate 800 and 700 */
+  --input: hsl(215 25% 22%);
+  --ring: hsl(31 100% 48%);
+  /* Brand Focus Ring */
+
+  --radius: 0.75rem;
+
+  /* Charts */
+  --chart-1: hsl(31 100% 48%);
+  --chart-2: hsl(210 40% 50%);
+  /* Blueish to complement */
+  --chart-3: hsl(35 100% 60%);
+  --chart-4: hsl(25 100% 35%);
+  --chart-5: hsl(40 100% 70%);
+
+  /* Sidebar - Matches App Background */
+  --sidebar: hsl(226 48% 8.5%);
+  --sidebar-foreground: hsl(210 40% 98%);
+  --sidebar-primary: hsl(31 100% 48%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(215 28% 17%);
+  --sidebar-accent-foreground: hsl(210 40% 98%);
+  --sidebar-border: hsl(215 25% 22%);
+  --sidebar-ring: hsl(31 100% 48%);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
